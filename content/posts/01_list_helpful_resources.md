@@ -44,10 +44,11 @@ This blog helps me keep a track of various resources I come across. Welcome to o
 ---
 
 ## Why would you do this ..
-(My way of protesting for/against some things:)
-#### .. StackOverflow
-1. [Will you help build our new visual identity?
+(My way of protesting for/against some things/platforms I used to look forward to)
+1. **..StackOverflow:** [Will you help build our new visual identity?
 ](https://meta.stackexchange.com/questions/411312/will-you-help-build-our-new-visual-identity?cb=1)
+2. **..Anthropic:** [Our position on open-weights models
+](https://www.anthropic.com/news/position-open-weights-models)
 
 
 <!-- ## Networks
